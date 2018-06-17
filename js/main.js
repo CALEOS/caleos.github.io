@@ -18,20 +18,20 @@
         $("html").addClass('cl-preload');
 
         $WIN.on('load', function() {
-
-            setCopyListener();
-            setQrListener();
-
-            $(".copy-icon").on('click')
-
+          debugger;
             // will first fade out the loading animation
             $("#loader").fadeOut("slow", function() {
+              debugger;
                 // will fade out the whole DIV that covers the website.
                 $("#preloader").delay(300).fadeOut("slow");
+                debugger;
             });
 
             $("html").removeClass('cl-preload');
             $("html").addClass('cl-loaded');
+
+            setCopyListener();
+            setQrListener();
 
         });
     };
