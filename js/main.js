@@ -18,13 +18,10 @@
         $("html").addClass('cl-preload');
 
         $WIN.on('load', function() {
-          debugger;
             // will first fade out the loading animation
             $("#loader").fadeOut("slow", function() {
-              debugger;
                 // will fade out the whole DIV that covers the website.
                 $("#preloader").delay(300).fadeOut("slow");
-                debugger;
             });
 
             $("html").removeClass('cl-preload');
@@ -39,9 +36,13 @@
     var setQrListener = function() {
       $(".qr-code").on("click", function() {
         if ($(this).css("width") == "200px"){
-          $(this).css("width", "20px").css("height","20px");
+          $(this).css("width", "20px")
+          .css("height","20px")
+          .css("margin-left", "0px");
         }else{
-          $(this).css("width", "200px").css("height","200px");
+          $(this).css("width", "200px")
+          .css("height","200px")
+          .css("margin-left", "100px");
         }
       });
     }

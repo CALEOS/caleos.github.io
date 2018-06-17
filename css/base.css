@@ -565,7 +565,8 @@ textarea {
         width: 75%;
     }
     .tab-full {
-        width: 100%;
+      max-width: 820px;
+      margin: auto;
     }
 }
 
