@@ -579,7 +579,7 @@ to find out more about CalEOS & our mission.</p>
 
                 <h3 class="h6">Send Us A Message</h3>
 
-                <form name="contactForm" id="contactForm" method="post" action="http://formspree.io/info@caleos.io" novalidate="novalidate">
+                <form name="contactForm" id="contactForm" method="post" action="https://formspree.io/info@caleos.io" novalidate="novalidate">
                     <fieldset>
 
                     <div class="form-field">
@@ -592,10 +592,13 @@ to find out more about CalEOS & our mission.</p>
                         <input name="contactSubject" type="text" id="contactSubject" placeholder="Subject" value="" class="full-width">
                     </div>
                     <div class="form-field">
-                        <textarea name="contactMessage" id="contactMessage" placeholder="Your Message" rows="10" cols="50" required="" aria-required="true" class="full-width"></textarea>
+                        <!-- <textarea name="contactMessage" id="contactMessage" placeholder="Your Message" rows="10" cols="50" required="" aria-required="true" class="full-width"></textarea> -->
+                        <input name="contactMessage" style="min-height: 200px;"id="contactMessage" placeholder="Your Message" type="text" required="" class="full-width"></textarea>
+
                     </div>
                     <div class="form-field">
-                        <button class="full-width btn--primary">Submit</button>
+                      <input class="full-width btn--primary"type="submit" value="Submit">
+                        <!-- <button class="full-width btn--primary">Submit</button> -->
                         <div class="submit-loader">
                             <div class="text-loader">Sending...</div>
                             <div class="s-loader">
