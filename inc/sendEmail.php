@@ -1,7 +1,7 @@
 ﻿<?php
 
 // Replace this with your own email address
-$siteOwnersEmail = '//formspree.io/you@email.com';
+$siteOwnersEmail = 'info@caleos.io';
 
 
 if($_POST) {
