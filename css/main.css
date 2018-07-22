@@ -1743,7 +1743,7 @@ button::-moz-focus-inner, input::-moz-focus-inner {
     text-transform: uppercase;
     letter-spacing: .3rem;
     position: relative;
-    margin-top: 0;
+    margin-top: -40px;
     margin-bottom: 1.2rem;
     margin-left: 6px;
 }
@@ -1757,13 +1757,14 @@ button::-moz-focus-inner, input::-moz-focus-inner {
 }
 
 .home-content__main {
-    padding-top: 24rem;
+    /* padding-top: 24rem; */
     position: relative;
+    margin-top: -100px;
 }
 
 .home-content__buttons {
-    padding-top: 6rem;
-    text-align: left;
+    /* padding-top: 6rem; */
+    text-align: center;
 }
 
 .home-content__buttons .btn {
@@ -2024,7 +2025,7 @@ html.no-csstransitions .home-content__main {
         display: none;
     }
     .home-content__main {
-        padding-top: 21rem;
+        /* padding-top: 21rem; */
         padding-right: 80px;
         max-width: 680px;
     }
@@ -2033,6 +2034,7 @@ html.no-csstransitions .home-content__main {
 @media only screen and (max-width: 800px) {
     .home-content h3 {
         font-size: 1.5rem;
+        margin-top:0;
     }
     .home-content h1 {
         font-size: 4rem;
@@ -2065,6 +2067,9 @@ html.no-csstransitions .home-content__main {
     .home-content__line {
         right: 5.5rem;
     }
+    .home-content h3 {
+        margin-top:0;
+    }
 }
 
 @media only screen and (max-width: 600px) {
@@ -2089,6 +2094,9 @@ html.no-csstransitions .home-content__main {
     }
     .home-content__line {
         height: 7.2rem;
+    }
+    .home-content h3 {
+        margin-top:0;
     }
 }
 
@@ -2116,11 +2124,17 @@ html.no-csstransitions .home-content__main {
     .home-social {
         display: none;
     }
+    .home-content h3 {
+        margin-top:0;
+    }
 }
 
 @media only screen and (max-width: 450px) {
     .home-content h1 {
         font-size: 3.3rem;
+    }
+    .home-content h3 {
+        margin-top:0;
     }
 }
 
@@ -2132,8 +2146,11 @@ html.no-csstransitions .home-content__main {
         font-size: 3.2rem;
     }
     .home-content__main {
-        padding-top: 16.2rem;
+        /* padding-top: 16.2rem; */
         width: auto;
+    }
+    .home-content h3 {
+        margin-top:0;
     }
 }
 
@@ -2251,6 +2268,9 @@ html.no-csstransitions .home-content__main {
     }
     .stats h5 {
         margin-top: 1.2rem;
+    }
+    .home-content__main {
+      margin-top: -60px;
     }
 }
 
