@@ -1738,12 +1738,12 @@ button::-moz-focus-inner, input::-moz-focus-inner {
 
 .home-content h3 {
     font-family: "montserrat-medium", sans-serif;
-    font-size: 1.6rem;
+    /* font-size: 1.6rem; */
     color: rgba(255, 255, 255, 0.5);
     text-transform: uppercase;
     letter-spacing: .3rem;
     position: relative;
-    margin-top: -40px;
+    margin-top: -100px;
     margin-bottom: 1.2rem;
     margin-left: 6px;
 }
@@ -1775,6 +1775,10 @@ button::-moz-focus-inner, input::-moz-focus-inner {
     letter-spacing: .25rem;
     -webkit-transition: all 0.5s ease-in-out;
     transition: all 0.5s ease-in-out;
+}
+
+.contact-button {
+  margin-left: -120px !important;
 }
 
 .home-content__buttons .btn:last-child {
@@ -2015,6 +2019,9 @@ html.no-csstransitions .home-content__main {
     .home-content__main {
         max-width: 800px;
     }
+    .contact-button {
+      margin-left:0 !important;
+    }
 }
 
 @media only screen and (max-width: 1000px) {
@@ -2029,12 +2036,15 @@ html.no-csstransitions .home-content__main {
         padding-right: 80px;
         max-width: 680px;
     }
+    .home-content h3 {
+      margin-top:-50px;
+    }
+
 }
 
 @media only screen and (max-width: 800px) {
     .home-content h3 {
         font-size: 1.5rem;
-        margin-top:0;
     }
     .home-content h1 {
         font-size: 4rem;
@@ -2055,7 +2065,7 @@ html.no-csstransitions .home-content__main {
     }
     .home-content__buttons .btn {
         display: block;
-        width: 70%;
+        width: 100%;
         margin: 1.5rem 0 0 0;
     }
     .home-social {
