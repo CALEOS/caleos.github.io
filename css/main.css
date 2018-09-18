@@ -2909,11 +2909,13 @@ html.no-csstransitions .home-content__main {
  * ------------------------------------------------------------------- */
 .s-contact {
     background-color: #151515;
-    background-image: url("../images/contact-bg.jpg");
+    background-image: url("../images/blocks.jpg");
     background-repeat: no-repeat;
     background-position: center, center;
-    padding-top: 15rem;
-    padding-bottom: 12rem;
+    /* padding-top: 15rem; */
+    /* padding-bottom: 12rem; */
+    background-size: cover;
+
     color: rgba(255, 255, 255, 0.5);
     position: relative;
 }
