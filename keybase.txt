@@ -1,0 +1,56 @@
+==================================================================
+https://keybase.io/donp
+--------------------------------------------------------------------
+
+I hereby claim:
+
+  * I am an admin of https://caleos.io
+  * I am donp (https://keybase.io/donp) on keybase.
+  * I have a public key ASBwjS0ukZP-pEXfKrXTywUp2JB1NjzY6x7dIzyWR38l4Qo
+
+To do so, I am signing this object:
+
+{
+  "body": {
+    "key": {
+      "eldest_kid": "0120708d2d2e9193fea445df2ab5d3cb0529d89075363cd8eb1edd233c96477f25e10a",
+      "host": "keybase.io",
+      "kid": "0120708d2d2e9193fea445df2ab5d3cb0529d89075363cd8eb1edd233c96477f25e10a",
+      "uid": "97dfd691d05a0f0ac2ce3c043764d319",
+      "username": "donp"
+    },
+    "merkle_root": {
+      "ctime": 1537894964,
+      "hash": "cd128d36188facedd33aea8e4e4f4d1ed87161531cddf2dea6165fa18dc8d88951a38e1b9c4a19bee9aabc783c8cf6808e5710d17d85875bc555621bc9d854d4",
+      "hash_meta": "5e7d01e9be9f430e267f447ae90fec759b668ffe2fdc04df072e36d1c1954251",
+      "seqno": 3687866
+    },
+    "service": {
+      "entropy": "TjaMUF7VaAaqwDqWtjzwqpCO",
+      "hostname": "caleos.io",
+      "protocol": "https:"
+    },
+    "type": "web_service_binding",
+    "version": 2
+  },
+  "client": {
+    "name": "keybase.io go client",
+    "version": "2.4.0"
+  },
+  "ctime": 1537894972,
+  "expire_in": 504576000,
+  "prev": "7aa8a4c6d48c82bd53c61b3597955651f07f6c3141442ceadb5fa910ac3dd2b5",
+  "seqno": 24,
+  "tag": "signature"
+}
+
+which yields the signature:
+
+hKRib2R5hqhkZXRhY2hlZMOpaGFzaF90eXBlCqNrZXnEIwEgcI0tLpGT/qRF3yq108sFKdiQdTY82Ose3SM8lkd/JeEKp3BheWxvYWTESpcCGMQgeqikxtSMgr1Txhs1l5VWUfB/bDFBRCzq21+pEKw90rXEION9RPqBOFjlC/RnLRhQcjeu54Vn0JiSJm838hnlpGHrAgHCo3NpZ8RAaovcYXMCYl9AXyZElot0ae0kFodWQWxt78v0WaMsEtcrOHsNDbDwkX7imGFED+jOW1P2L8AeDZLablQ77feDCKhzaWdfdHlwZSCkaGFzaIKkdHlwZQildmFsdWXEIIKahMJnMYPhXtcq3ZHXOUlJQhMnuonfgUSqOisSBsiCo3RhZ80CAqd2ZXJzaW9uAQ==
+
+And finally, I am proving ownership of this host by posting or
+appending to this document.
+
+View my publicly-auditable identity here: https://keybase.io/donp
+
+==================================================================
