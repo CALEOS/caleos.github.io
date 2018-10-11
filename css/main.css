@@ -1896,7 +1896,7 @@ button::-moz-focus-inner, input::-moz-focus-inner {
 }
 
 .home-social span {
-    color: #000;
+    color: #fff;
     right: 4.5rem;
     font-size: 1.3rem;
     opacity: 0;
