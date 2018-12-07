@@ -1,65 +1,62 @@
 {
-  "producer_account_name": "blockproducer",
+  "producer_account_name": "caleosblocks",
   "producer_public_key": "Key: PUBLICKEY",
   "org": {
-    "candidate_name": "Telos-BlockProducer",
-    "website": "https://www.blockproducer.com/",
-    "code_of_conduct": "https://www.blockproducer.com/coc",
-    "ownership_disclosure": "https://www.blockproducer.com/ownership",
-    "email": "info@blockproducer.com",
+    "candidate_name": "caleosblocks",
+    "website": "https://www.caleos.io/",
+    "code_of_conduct": "https://www.caleos.io/coc",
+    "ownership_disclosure": "https://www.caleos.io/ownership",
+    "email": "info@caleos.io",
     "branding": {
-      "logo_256": "https://www.blockproducer.com/images/logo_256x256.png",
-      "logo_1024": "https://www.blockproducer.com/images/logo_1024x1024.png",
-      "logo_svg": "https://www.blockproducer.com/images/logo_128x128.svg"
+      "caleos_white_png": "https://www.caleos.io/images/caleos_white.png",
+      "caleos_black_png": "https://www.caleos.io/images/caleos_black.png",
+      "caleos_white_svg": "https://www.caleos.io/images/caleos_white.svg",
+      "caleos_black_svg": "https://www.caleos.io/images/caleos_black.svg"
     },
     "location": {
-      "name": "City",
-      "country": "Country",
-      "latitude": 10.4896813,
-      "longitude": -66.9294377
+      "name": "Santa Cruz",
+      "country": "USA",
+      "latitude": 36.972323,
+      "longitude": -122.024017
     },
     "social": {
-      "steemit": "blockproducer",
-      "twitter": "blockproducer",
-      "youtube": "blockproducer",
-      "facebook": "",
-      "github": "blockproducer",
-      "reddit": "",
-      "keybase": "",
-      "telegram": "blockproducer",
-      "wechat": ""
+      "twitter": "@caleosio",
+      "steemit": "@caleosio",
+      "facebook": "caleos.io",
+      "github": "CALEOS",
+      "telegram": "CalEOS"
     }
   },
   "nodes": [
     {
       "location": {
-        "name": "City",
-        "country": "Country",
-        "latitude": 12.34567,
-        "longitude": -123.456789
+        "name": "San Jose",
+        "country": "USA",
+        "latitude": 37.334174, 
+        "longitude": -121.891759
       },
       "node_type": "producer"
     },
     {
       "location": {
-        "name": "City",
-        "country": "Country",
-        "latitude": 12.34567,
-        "longitude": -123.456789
+        "name": "San Jose",
+        "country": "USA",
+        "latitude": 37.334174, 
+        "longitude": -121.891759
       },
       "node_type": "seed",
-      "p2p_endpoint": "p2p.telos.blockproducer.com:9876"
+      "p2p_endpoint": "p2p.telos.caleos.io:9876"
     },
     {
       "location": {
-        "name": "City",
-        "country": "Country",
-        "latitude": 12.34567,
-        "longitude": -123.456789
+        "name": "San Jose",
+        "country": "USA",
+        "latitude": 37.334174, 
+        "longitude": -121.891759
       },
       "node_type": "full",
-      "api_endpoint": "https://api.telos.blockproducer.com/",
-      "ssl_endpoint": "https://api.telos.blockproducer.com/"
+      "api_endpoint": "https://api.telos.caleos.io/",
+      "ssl_endpoint": "https://api.telos.caleos.io/"
     }
   ]
 }
