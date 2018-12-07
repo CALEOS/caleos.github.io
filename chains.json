@@ -1,9 +1,5 @@
 {
    "chains": {
-      "EOS_chainId_1234...": "/bp.json",
-      "Telos_chainId_1234...": "/telos/bp.json",
-      "Worbli_chainId_1234...": "/worbli/bp.json"
-   },
-   "additional info1": "allows for the addition of future relevant info",
-   "additional info2": "future ready...",
+      "<TELOS CHAINID TBD>": "/bp.json"
+   }
 }
