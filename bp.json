@@ -1,0 +1,65 @@
+{
+  "producer_account_name": "blockproducer",
+  "producer_public_key": "Key: PUBLICKEY",
+  "org": {
+    "candidate_name": "Telos-BlockProducer",
+    "website": "https://www.blockproducer.com/",
+    "code_of_conduct": "https://www.blockproducer.com/coc",
+    "ownership_disclosure": "https://www.blockproducer.com/ownership",
+    "email": "info@blockproducer.com",
+    "branding": {
+      "logo_256": "https://www.blockproducer.com/images/logo_256x256.png",
+      "logo_1024": "https://www.blockproducer.com/images/logo_1024x1024.png",
+      "logo_svg": "https://www.blockproducer.com/images/logo_128x128.svg"
+    },
+    "location": {
+      "name": "City",
+      "country": "Country",
+      "latitude": 10.4896813,
+      "longitude": -66.9294377
+    },
+    "social": {
+      "steemit": "blockproducer",
+      "twitter": "blockproducer",
+      "youtube": "blockproducer",
+      "facebook": "",
+      "github": "blockproducer",
+      "reddit": "",
+      "keybase": "",
+      "telegram": "blockproducer",
+      "wechat": ""
+    }
+  },
+  "nodes": [
+    {
+      "location": {
+        "name": "City",
+        "country": "Country",
+        "latitude": 12.34567,
+        "longitude": -123.456789
+      },
+      "node_type": "producer"
+    },
+    {
+      "location": {
+        "name": "City",
+        "country": "Country",
+        "latitude": 12.34567,
+        "longitude": -123.456789
+      },
+      "node_type": "seed",
+      "p2p_endpoint": "p2p.telos.blockproducer.com:9876"
+    },
+    {
+      "location": {
+        "name": "City",
+        "country": "Country",
+        "latitude": 12.34567,
+        "longitude": -123.456789
+      },
+      "node_type": "full",
+      "api_endpoint": "https://api.telos.blockproducer.com/",
+      "ssl_endpoint": "https://api.telos.blockproducer.com/"
+    }
+  ]
+}
