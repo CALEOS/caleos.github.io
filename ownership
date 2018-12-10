@@ -1,20 +1,19 @@
 {
-  "producer_account_name": "caleosblocks",
-  "org": {
-    "type": "LLC",
-    "state": "DE",
-    "country": "US"
-  },
-  "members": [
-    {
-      "name": "Jesse Schulman",
-      "title": "founder",
-      "ownership": 0.5
-    },
-    {
-      "name": "Donald Peat",
-      "title": "founder",
-      "ownership": 0.5
-    }
-  ]
+	"owner": {
+		"name": "Caleos LLC",
+		"type": "LLC",
+		"state": "DE",
+		"country": "US",
+		"members": [{
+				"name": "Jesse Schulman",
+				"title": "founder",
+				"ownership": 0.5
+			},
+			{
+				"name": "Donald Peat",
+				"title": "founder",
+				"ownership": 0.5
+			}
+		]
+	}
 }
