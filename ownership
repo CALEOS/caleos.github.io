@@ -9,12 +9,12 @@
     {
       "name": "Jesse Schulman",
       "title": "founder",
-      "ownership": .5
+      "ownership": 0.5
     },
     {
       "name": "Donald Peat",
       "title": "founder",
-      "ownership": .5
+      "ownership": 0.5
     }
   ]
 }
