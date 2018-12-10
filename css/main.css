@@ -1782,6 +1782,13 @@ button::-moz-focus-inner, input::-moz-focus-inner {
   margin-left: -120px !important;
 }
 
+.vote-tagline {
+  margin-right: 120px;
+  margin-top: 26px;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.7);
+}
+
 .home-content__buttons .btn:last-child {
     margin-right: 0;
 }
@@ -2022,6 +2029,9 @@ html.no-csstransitions .home-content__main {
     }
     .contact-button {
       margin-left:0 !important;
+    }
+    .vote-tagline {
+      margin-right: 0 !important;
     }
 }
 
