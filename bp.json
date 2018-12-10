@@ -1,8 +1,7 @@
 {
   "producer_account_name": "caleosblocks",
-  "producer_public_key": "Key: PUBLICKEY",
   "org": {
-    "candidate_name": "caleosblocks",
+    "candidate_name": "CALEOS",
     "website": "https://www.caleos.io/",
     "code_of_conduct": "https://www.caleos.io/coc",
     "ownership_disclosure": "https://www.caleos.io/ownership",
@@ -14,25 +13,25 @@
       "caleos_black_svg": "https://www.caleos.io/images/caleos_black.svg"
     },
     "location": {
-      "name": "Santa Cruz",
-      "country": "USA",
+      "name": "California",
+      "country": "US",
       "latitude": 36.972323,
       "longitude": -122.024017
     },
     "social": {
       "twitter": "@caleosio",
-      "steemit": "@caleosio",
-      "facebook": "caleos.io",
+      "medium": "@caleosio",
       "github": "CALEOS",
       "telegram": "CalEOS",
-      "medium": "@caleosio"
+      "facebook": "caleos.io",
+      "steemit": "@caleosio"
     }
   },
   "nodes": [
     {
       "location": {
         "name": "San Jose",
-        "country": "USA",
+        "country": "US",
         "latitude": 37.334174, 
         "longitude": -121.891759
       },
@@ -41,7 +40,7 @@
     {
       "location": {
         "name": "San Jose",
-        "country": "USA",
+        "country": "US",
         "latitude": 37.334174, 
         "longitude": -121.891759
       },
@@ -51,12 +50,12 @@
     {
       "location": {
         "name": "San Jose",
-        "country": "USA",
+        "country": "US",
         "latitude": 37.334174, 
         "longitude": -121.891759
       },
       "node_type": "full",
-      "api_endpoint": "https://telos.caleos.io/",
+      "api_endpoint": "http://telos.caleos.io/",
       "ssl_endpoint": "https://telos.caleos.io/"
     }
   ]
