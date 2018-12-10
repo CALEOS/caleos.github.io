@@ -1789,6 +1789,10 @@ button::-moz-focus-inner, input::-moz-focus-inner {
   color: rgba(255, 255, 255, 0.7);
 }
 
+.white-outline {
+  border-color: #FFFFFF !important;
+}
+
 .home-content__buttons .btn:last-child {
     margin-right: 0;
 }

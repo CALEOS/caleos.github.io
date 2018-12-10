@@ -2,15 +2,15 @@
   "producer_account_name": "caleosblocks",
   "org": {
     "candidate_name": "CALEOS",
-    "website": "https://www.caleos.io/",
-    "code_of_conduct": "https://www.caleos.io/coc",
-    "ownership_disclosure": "https://www.caleos.io/ownership",
+    "website": "https://caleos.io/",
+    "code_of_conduct": "https://caleos.io/coc",
+    "ownership_disclosure": "https://caleos.io/ownership",
     "email": "info@caleos.io",
     "branding": {
-      "caleos_white_png": "https://www.caleos.io/images/caleos_white.png",
-      "caleos_black_png": "https://www.caleos.io/images/caleos_black.png",
-      "caleos_white_svg": "https://www.caleos.io/images/caleos_white.svg",
-      "caleos_black_svg": "https://www.caleos.io/images/caleos_black.svg"
+      "caleos_white_png": "https://caleos.io/images/caleos_white.png",
+      "caleos_black_png": "https://caleos.io/images/caleos_black.png",
+      "caleos_white_svg": "https://caleos.io/images/caleos_white.svg",
+      "caleos_black_svg": "https://caleos.io/images/caleos_black.svg"
     },
     "location": {
       "name": "California",
@@ -32,7 +32,7 @@
       "location": {
         "name": "San Jose",
         "country": "US",
-        "latitude": 37.334174, 
+        "latitude": 37.334174,
         "longitude": -121.891759
       },
       "node_type": "producer"
@@ -41,7 +41,7 @@
       "location": {
         "name": "San Jose",
         "country": "US",
-        "latitude": 37.334174, 
+        "latitude": 37.334174,
         "longitude": -121.891759
       },
       "node_type": "seed",
@@ -51,7 +51,7 @@
       "location": {
         "name": "San Jose",
         "country": "US",
-        "latitude": 37.334174, 
+        "latitude": 37.334174,
         "longitude": -121.891759
       },
       "node_type": "full",
