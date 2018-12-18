@@ -8,10 +8,10 @@
     "email": "info@caleos.io",
     "phone": "+18313181884",
     "branding": {
-      "caleos_white_png": "https://caleos.io/images/caleos_white.png",
       "caleos_black_png": "https://caleos.io/images/caleos_black.png",
-      "caleos_white_svg": "https://caleos.io/images/caleos_white.svg",
-      "caleos_black_svg": "https://caleos.io/images/caleos_black.svg"
+      "caleos_white_png": "https://caleos.io/images/caleos_white.png",
+      "caleos_black_svg": "https://caleos.io/images/caleos_black.svg",
+      "caleos_white_svg": "https://caleos.io/images/caleos_white.svg"
     },
     "location": {
       "name": "California",
