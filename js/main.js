@@ -333,7 +333,7 @@
                 $.ajax({
 
                     type: "POST",
-                    url: "https://formspree.io/info@caleos.io",
+                    url: "inc/sendMail.php",
                     data: $(form).serialize(),
                     beforeSend: function() {
 
