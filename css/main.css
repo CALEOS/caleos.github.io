@@ -2429,6 +2429,7 @@ html.no-csstransitions .home-content__main {
     }
     .services-list .service-item:nth-child(2n+2) {
         padding-left: 20px;
+        margin-top: 80px;
     }
 }
 
