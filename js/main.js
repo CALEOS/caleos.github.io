@@ -333,7 +333,7 @@
                 $.ajax({
 
                     type: "POST",
-                    url: "inc/sendMail.php",
+                    url: "inc/sendEmail.php",
                     data: $(form).serialize(),
                     beforeSend: function() {
 
