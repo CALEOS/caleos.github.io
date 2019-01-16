@@ -800,6 +800,14 @@ textarea {
     .block-mob-1-2 .col-block:nth-child(2n+1) {
         clear: both;
     }
+
+}
+
+@media only screen and (min-width: 600px) {
+  iframe{
+    height: 315px;
+    width: 560px;
+  }
 }
 
 
