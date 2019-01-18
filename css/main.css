@@ -1160,7 +1160,7 @@ button::-moz-focus-inner, input::-moz-focus-inner {
  * ## display headings
  * ------------------------------------------------------------------- */
 .display-1 {
-    font-family: "Lato", sans-serif;
+    font-family: "montserrat-medium", sans-serif;
     font-size: 4.8rem;
     line-height: 1.25;
     color: #000000;
@@ -1172,7 +1172,7 @@ button::-moz-focus-inner, input::-moz-focus-inner {
 }
 
 .display-2 {
-    font-family: "Lato", sans-serif;
+    font-family: "montserrat-medium", sans-serif;
     font-size: 5.2rem;
     line-height: 1.255;
     color: #000000;
@@ -3193,7 +3193,6 @@ input:-webkit-autofill:focus {
 .submit-loader .text-loader {
     display: none;
     font-family: "montserrat-regular", sans-serif;
-    /* font-family: "Lato", sans-serif; */
     font-size: 1.3rem;
     font-weight: bold;
     line-height: 1.846;
