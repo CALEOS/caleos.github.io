@@ -3080,6 +3080,13 @@ html.no-csstransitions .home-content__main {
 .contact-content textarea.placeholder {
     color: #7f7f7f !important;
 }
+
+input:-webkit-autofill {
+    -webkit-text-fill-color: white;
+}
+input:-webkit-autofill:focus {
+    -webkit-text-fill-color: white;
+}
 .contact-primary, .contact-secondary {
     float: left;
     padding: 0 5rem;

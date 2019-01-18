@@ -327,7 +327,6 @@
 
             /* submit via ajax */
             submitHandler: function(form) {
-              debugger;
                 var sLoader = $('.submit-loader');
 
                 $.ajax({
