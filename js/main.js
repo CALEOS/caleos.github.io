@@ -334,12 +334,12 @@
                     type: "POST",
                     url: "https://formspree.io/info@caleos.io",
                     data: $(form).serialize(),
-                    dataType: 'json',
-                    beforeSend: function() {
-
-                        sLoader.slideDown("slow");
-
-                    }
+                    dataType: 'json'//,
+                    // beforeSend: function() {
+                    //
+                    //     sLoader.slideDown("slow");
+                    //
+                    // }
                     // success: function(msg) {
                     //
                     //     // Message was sent

@@ -3169,7 +3169,7 @@ input:-webkit-autofill:focus {
 }
 
 .message-success {
-    color: #000;
+    color: white;
 }
 
 .message-warning i, .message-success i {
