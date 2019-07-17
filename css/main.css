@@ -1789,6 +1789,10 @@ button::-moz-focus-inner, input::-moz-focus-inner {
   color: rgba(255, 255, 255, 0.7);
 }
 
+.vote-tagline a,strong {
+  font-family: "montserrat-medium", sans-serif;
+}
+
 .white-outline {
   border-color: #FFFFFF !important;
 }
