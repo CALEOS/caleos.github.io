@@ -3,8 +3,8 @@
   "org": {
     "candidate_name": "CalEOS",
     "website": "https://caleos.io",
-    "code_of_conduct": "https://caleos.io/#conduct",
-    "ownership_disclosure": "https://caleos.io/ownership.json",
+    "code_of_conduct": "https://caleos.io",
+    "ownership_disclosure": "https://caleos.io/ownership",
     "email": "info@caleos.io",
     "phone": "+18313181884",
     "branding": {
@@ -20,11 +20,11 @@
       "longitude": -122.024017
     },
     "social": {
-      "twitter": "@caleosio",
-      "medium": "@caleosio",
+      "twitter": "caleosio",
+      "medium": "caleosio",
       "github": "CALEOS",
       "telegram": "CalEOS",
-      "steemit": "@caleosio"
+      "steemit": "caleosio"
     }
   },
   "nodes": [
