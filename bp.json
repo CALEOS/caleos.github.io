@@ -1,7 +1,7 @@
 {
   "producer_account_name": "caleosblocks",
   "org": {
-    "candidate_name": "CalEOS",
+    "candidate_name": "CALEOS",
     "website": "https://caleos.io",
     "code_of_conduct": "https://caleos.io#conduct",
     "ownership_disclosure": "https://caleos.io#team",
@@ -54,7 +54,7 @@
         "latitude": 37.334174,
         "longitude": -121.891759
       },
-      "node_type": "full",
+      "node_type": "query",
       "api_endpoint": "http://telos.caleos.io",
       "ssl_endpoint": "https://telos.caleos.io"
     }
