@@ -57,7 +57,7 @@
       "node_type": "query",
       "api_endpoint": "http://telos.caleos.io",
       "ssl_endpoint": "https://telos.caleos.io",
-      "features": ["chain_api"]
+      "features": ["chain-api"]
     }
   ]
 }
