@@ -54,7 +54,7 @@
         "latitude": 37.334174,
         "longitude": -121.891759
       },
-      "node_type": "full",
+      "node_type": "query",
       "api_endpoint": "http://testnet.telos.caleos.io",
       "ssl_endpoint": "https://testnet.telos.caleos.io"
     }
