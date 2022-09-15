@@ -1592,6 +1592,10 @@ a.pswp__share--pinterest:hover {
     color: #CE272D;
 }
 
+.twitter-timeline{
+    margin:auto;
+}
+
 a.pswp__share--download:hover {
     background: #DDD;
 }
