@@ -1,0 +1,63 @@
+{
+  "producer_account_name": "caleosblocks",
+  "org": {
+    "candidate_name": "CALEOS",
+    "website": "https://caleos.io",
+    "code_of_conduct": "https://caleos.io#conduct",
+    "ownership_disclosure": "https://caleos.io#team",
+    "email": "info@caleos.io",
+    "branding": {
+      "logo_256": "https://caleos.io/images/caleos_black.png",
+      "logo_1024": "https://caleos.io/images/caleos_black_lg.png",
+      "caleos_white_png": "https://caleos.io/images/caleos_white.png",
+      "logo_svg": "https://caleos.io/images/caleos_black.svg",
+      "caleos_white_svg": "https://caleos.io/images/caleos_white.svg"
+    },
+    "location": {
+      "name": "California",
+      "country": "US",
+      "latitude": 36.972323,
+      "longitude": -122.024017
+    },
+    "social": {
+      "twitter": "caleosio",
+      "medium": "caleosio",
+      "github": "CALEOS",
+      "telegram": "CalEOS",
+      "steemit": "caleosio"
+    }
+  },
+  "nodes": [
+    {
+      "location": {
+        "name": "San Jose",
+        "country": "US",
+        "latitude": 37.334174,
+        "longitude": -121.891759
+      },
+      "node_type": "producer"
+    },
+    {
+      "location": {
+        "name": "San Jose",
+        "country": "US",
+        "latitude": 37.334174,
+        "longitude": -121.891759
+      },
+      "node_type": "seed",
+      "p2p_endpoint": "eos.caleos.io:9881"
+    },
+    {
+      "location": {
+        "name": "San Jose",
+        "country": "US",
+        "latitude": 37.334174,
+        "longitude": -121.891759
+      },
+      "node_type": "query",
+      "api_endpoint": "http://eos.caleos.io",
+      "ssl_endpoint": "https://eos.caleos.io",
+      "features": ["chain-api"]
+    }
+  ]
+}
