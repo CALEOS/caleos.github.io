@@ -1791,10 +1791,6 @@ button::-moz-focus-inner, input::-moz-focus-inner {
   border-color: #FFFFFF !important;
 }
 
-.home-content__buttons .btn:last-child {
-    margin-right: 0;
-}
-
 .home-content__buttons .btn:hover,
 .home-content__buttons .btn:focus {
     background: #FFFFFF !important;
