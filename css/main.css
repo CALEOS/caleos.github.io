@@ -2149,6 +2149,9 @@ html.no-csstransitions .home-content__main {
         width: auto;
         margin: 1.5rem 0 0 0;
     }
+    .home-content__buttons .btn:last-child {
+        margin-right: 0;
+    }
     .home-social {
         display: none;
     }
