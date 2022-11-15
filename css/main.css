@@ -1746,7 +1746,6 @@ button::-moz-focus-inner, input::-moz-focus-inner {
     position: relative;
     margin-top: -100px;
     margin-bottom: 1.2rem;
-    margin-left: 6px;
 }
 
 .home-content h1 {
@@ -1778,12 +1777,7 @@ button::-moz-focus-inner, input::-moz-focus-inner {
     transition: all 0.5s ease-in-out;
 }
 
-.contact-button {
-  margin-left: -120px !important;
-}
-
 .vote-tagline {
-  margin-right: 120px;
   margin-top: 26px;
   text-align: center;
   color: rgba(255, 255, 255, 0.7);
@@ -2044,11 +2038,11 @@ html.no-csstransitions .home-content__main {
     .home-content__main {
         max-width: 800px;
     }
-    .contact-button {
-      margin-left:0 !important;
-    }
     .vote-tagline {
       margin-right: 0 !important;
+    }
+    .home-content__buttons .btn:last-child {
+      margin-right: 1.5rem;
     }
 }
 
