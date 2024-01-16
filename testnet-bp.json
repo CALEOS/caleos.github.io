@@ -20,11 +20,10 @@
       "longitude": -122.024017
     },
     "social": {
-      "twitter": "caleosio",
-      "medium": "caleosio",
-      "github": "CALEOS",
-      "telegram": "CalEOS",
-      "steemit": "caleosio"
+      "twitter": "caleosblocks",
+      "medium": "caleosblocks",
+      "github": "caleos",
+      "telegram": "caleosblocks"
     }
   },
   "nodes": [
