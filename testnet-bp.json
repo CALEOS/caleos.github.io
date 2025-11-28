@@ -44,7 +44,7 @@
         "longitude": -121.891759
       },
       "node_type": "seed",
-      "p2p_endpoint": "testnet.telos.caleos.io:9879"
+      "p2p_endpoint": "testnet.telos.caleos.io:9876"
     },
     {
       "location": {
