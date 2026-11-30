@@ -5,7 +5,7 @@
 
     var cfg = {
         scrollDuration : 800, // smoothscroll duration
-        mailChimpURL   : 'https://caleos.us18.list-manage.com/subscribe/post?u=18a9bea01ed1b972bce976289&amp;id=14ac6f99ad'    // mailchimp url
+        mailChimpURL   : ''    // mailchimp url
     },
 
     $WIN = $(window);
@@ -461,9 +461,7 @@
         clSmoothScroll();
         clPlaceholder();
         clAlertBoxes();
-        clContactForm();
         clAOS();
-        clAjaxChimp();
         clBackToTop();
 
     })();
